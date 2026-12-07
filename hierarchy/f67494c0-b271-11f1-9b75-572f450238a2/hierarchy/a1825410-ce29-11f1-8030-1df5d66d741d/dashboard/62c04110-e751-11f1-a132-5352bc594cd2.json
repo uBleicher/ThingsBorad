@@ -347,7 +347,7 @@
                 "name" : "SteamConsumptionDaily",
                 "type" : "timeseries",
                 "label" : "Steam consumption - current day",
-                "color" : "#E89623",
+                "color" : "#4CAF50",
                 "settings" : {
                   "yAxisId" : "axis1",
                   "showInLegend" : true,
